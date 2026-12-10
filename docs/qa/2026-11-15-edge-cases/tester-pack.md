@@ -11,7 +11,7 @@ The money here is test money, so you can't lose anything real.
 ## Before you start
 
 - [ ] HoneBill is installed and you're signed in. Write down the **app version** shown at the bottom of Profile.
-- [ ] You have **at least ₱200 in your Online balance** and **at least ₱100 in your Offline balance**. Use **Top Up** (free test money) and **Transfer to Offline Balance** if needed.
+- [ ] You have **adWt least ₱200 in your Online balance** and **at least ₱100 in your Offline balance**. Use **Top Up** (free test money) and **Transfer to Offline Balance** if needed.
 - [ ] You have **text load or an active text promo**. Offline payments are sent as a normal SMS.
 - [ ] You know your partner's **6-character ID** (Home or Profile; tap it to copy). Capital and small letters matter.
 - [ ] Your phone is charged above 50%.
